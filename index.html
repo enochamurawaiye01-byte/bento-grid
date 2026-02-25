@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Document</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+
+        align-items: center;
+    justify-content: center;
+
+}
+
+.main {
+    display: grid;
+    grid-template-columns: 350px 835px 350px;
+    grid-template-rows: auto auto auto;
+    column-gap: 20px;
+    row-gap: 20px;
+    width: max-content;
+    margin: 60px auto;
+}
+
+.create {
+    background-color: hsl(31, 66%, 93%);
+    height: 650px;
+    border-radius: 15px;
+    padding: 40px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.create p {
+    font-size: 40px;
+    margin: 0;
+}
+
+.create span {
+    color: hsl(256, 67%, 59%);
+}
+
+.create button {
+    margin-top: 30px;
+    font-size: 20px;
+    padding: 15px 30px;
+    background-color: hsl(39, 100%, 71%);
+    color: hsl(256, 67%, 59%);
+    border: none;
+    border-radius: 28px;
+    align-self: flex-start;
+}
+
+.social {
+    background-color: hsl(256, 67%, 59%);
+    height: 500px;
+    border-radius: 15px;
+    padding: 40px;
+    box-sizing: border-box;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.social .headline {
+    font-size: 80px;
+    line-height: 1.1;
+    margin: 0 0 20px 0;
+}
+
+.social span {
+    color: hsl(39, 100%, 71%);
+}
+
+.stars {
+    font-size: 30px;
+    color: hsl(39, 100%, 71%);
+    margin: 20px 0;
+}
+
+.sub-text {
+    font-size: 20px;
+    margin: 0;
+}
+
+.schedule {
+    background-color: hsl(254, 88%, 90%);
+    height: 950px;
+    border-radius: 15px;
+    grid-row: span 2;
+    padding: 20px;
+}
+.schedule img{
+    width:340px;
+    height: 400px;
+    margin-left: 11px;
+}
+
+.sub-main {
+    grid-column: 1 / span 2;
+    display: grid;
+    grid-template-columns: 350px 390px 420px;
+    column-gap: 20px;
+    row-gap: 20px;
+}
+
+.box {
+    border-radius: 15px;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.box1 {
+    height: 650px;
+    background-color: hsl(39, 100%, 71%);
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.box1-main-text {
+    font-size: 60px;
+    margin: 0;
+}
+
+.box1-image-space {
+    width: 200px;
+    height: 350px;
+    border-radius: 12px;
+}
+
+.box1-image-space img {
+    width: 320px;
+    margin-top: 50px;
+    margin-left: 0px;
+}
+
+.box2 {
+    height: 780px;
+    background-color: white;
+    margin-top: -130px;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.box2 img {
+    width: 100%;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+.box3 {
+    height: 450px;
+    background-color: hsl(39, 100%, 71%);
+    margin-top: -130px;
+}
+
+.extra {
+    grid-column: 3;
+    height: 300px;
+    width: 800px;
+    background-color: hsl(256, 67%, 59%);
+    border-radius: 15px;
+    margin-top: -320px;
+    justify-self: start;
+    margin-left: -440px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="main">
+
+    <div class="create">
+        <p>Create and schedule content <span>quicker</span></p>
+        <button>Create post</button>
+    </div>
+
+    <div class="social">
+        <p class="headline">Social Media<span>10X</span>Faster with AI</p>
+        <div class="stars">★ ★ ★ ★ ★</div>
+        <p class="sub-text">Over 4000 5-star reviews</p>
+    </div>
+
+    <div class="schedule">
+        <p style="font-size: 35px; margin: 16px;">Schedule to social media.</p>
+        <img src="illustration-schedule-posts.webp" alt="">
+        <p style="font-size: 25px; margin-left: 15px;">Optimize post timings to publish content at perfect time for your audience.</p>
+    </div>
+
+    <div class="sub-main">
+
+        <div class="box box1">
+            <p class="box1-main-text">
+                Write your content using AI
+            </p>
+
+            <div class="box1-image-space">
+                <img src="illustration-ai-content.webp" alt="" >
+            </div>
+        </div>
+
+        <div class="box box2">
+            <img src="illustration-multiple-platforms.webp" alt="Box2 Image" style=" width: 520px ;">
+            <p style="font-size: 50px; margin: 10px 0;">Manage mutiple account and platforms.</p>
+            <p style="font-size: 120px; margin: 5px 0; margin-top: 40px;">>56%</p>
+            <p style="font-size: 25px; margin: 10px 0; "> faster audience growth</p>
+            <img src="illustration-audience-growth.webp" alt="Box2 Second Image" style="margin-top:30px ; ">
+        </div>
+
+        <div class="box box3">
+            <p style="font-size: 60px; margin-top: 10px;"> Maintain a cosistent posting sechedule.</p>
+            <img src="illustration-consistent-schedule.webp" alt="" style=" width: 370px;margin-top: -40px;">
+        </div>
+    </div>
+
+    <div class="extra" style="display: flex;">
+        <img src="illustration-grow-followers.webp" alt="" style="margin-left:40px ;">
+        <p style="color: white; font-size:50px ;">Grow followers with non-stop content</p>
+    </div>
+
+</div>
+
+</body>
+</html>
